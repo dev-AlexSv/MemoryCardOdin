@@ -1,0 +1,19 @@
+#card-container {
+    padding: 1%;
+    width: 96%;
+    min-height: 500px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-auto-rows: 1fr;
+    padding: 20px;
+    justify-items: center;
+    justify-content: space-around;
+    gap: 20px;
+}
+
+h1 {
+    width: 30%;
+    text-align: center;
+    margin: 0 auto;
+    font-size: 1.5rem;
+}
